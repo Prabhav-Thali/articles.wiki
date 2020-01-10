@@ -1,4 +1,4 @@
-# How Cluster-IP, Nodeport, and Load-balancer different from each other?
+# How Cluster-IP, Nodeport, and Load-balancer differ?
 ## ClusterIP:
 ClusterIP is the default Kubernetes service. This service is created inside a cluster and can only be accessed by other pods in that cluster. So basically we use this type of service when we want to expose a service to other pods within the same cluster. 
 This service is accessed using Kubernetes proxy.
