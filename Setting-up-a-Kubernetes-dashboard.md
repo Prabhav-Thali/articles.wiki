@@ -1,5 +1,6 @@
 # Kubernetes Dashboard - x86/s390x
 
+## x86 Dashboard setup
 **Initialize the kubernetes cluster: **
 kubeadm init --pod-network-cidr=10.244.0.0/16 --apiserver-advertise-address=9.98.177.251 --token 3s1i5s.oozk58r7pvpphtlf --token-ttl 0
 
@@ -33,4 +34,5 @@ kubectl create clusterrolebinding cluster-admin-dashboard-sa \
 kubectl get secret | grep cluster-admin-dashboard-sa - this will give a dashboard service account token name whose value can be obtained from below command. For eg, if "cluster-admin-dashboard-sa-token-4276t" is the token.
 kubectl describe secret cluster-admin-dashboard-sa-token-4276t
 
-For s390x, refer to [Kubenetes-dashboard on s390x](https://developer.ibm.com/recipes/tutorials/kubernetes-dashboard-on-ibm-z/)
+## For s390x Dashboard setup
+Refer to [Kubenetes-dashboard on s390x](https://developer.ibm.com/recipes/tutorials/kubernetes-dashboard-on-ibm-z/)
