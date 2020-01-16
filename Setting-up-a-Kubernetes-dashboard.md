@@ -18,8 +18,7 @@ Run "kubectl apply -f [podnetwork].yaml" with one of the options listed at:
 
 **Then you can join any number of worker nodes by running the following on each as root:**
 
-kubeadm join 9.98.177.251:6443 --token 6b4l5a.nahors9iyi5jj4zu \
-    --discovery-token-ca-cert-hash sha256:20d26401c132c5f500f4811dd1b5a19e2366430ca94e19da21cbccbc0bf32c7b
+kubeadm join 9.98.177.251:6443 --token 6b4l5a.nahors9iyi5jj4zu --discovery-token-ca-cert-hash sha256:20d26401c132c5f500f4811dd1b5a19e2366430ca94e19da21cbccbc0bf32c7b
 
 
 **Apply following kubernetes-dashboard.yaml: **
