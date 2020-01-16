@@ -22,6 +22,7 @@ kubeadm join 9.98.177.251:6443 --token 6b4l5a.nahors9iyi5jj4zu \
     --discovery-token-ca-cert-hash sha256:20d26401c132c5f500f4811dd1b5a19e2366430ca94e19da21cbccbc0bf32c7b
 
 **Apply following kubernetes-dashboard.yaml: ** 
+
 kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v1.10.1/src/deploy/recommended/kubernetes-dashboard.yaml
 
 kubectl proxy &
