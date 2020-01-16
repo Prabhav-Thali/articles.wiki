@@ -34,5 +34,5 @@ kubectl create clusterrolebinding cluster-admin-dashboard-sa \
 kubectl get secret | grep cluster-admin-dashboard-sa - this will give a dashboard service account token name whose value can be obtained from below command. For eg, if "cluster-admin-dashboard-sa-token-4276t" is the token.
 kubectl describe secret cluster-admin-dashboard-sa-token-4276t
 
-## For s390x Dashboard setup
+## s390x Dashboard setup
 Refer to [Kubenetes-dashboard on s390x](https://developer.ibm.com/recipes/tutorials/kubernetes-dashboard-on-ibm-z/)
